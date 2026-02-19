@@ -142,7 +142,7 @@ assert _exit_code == 0
 
 ### Tree
 
-The option `--format=string` outputs the parsed tree as a Python `Tree()` expression. This is useful for evaluating and visualizing the tree.
+The option `--format=tree` outputs the parsed tree as a Python `Tree()` expression. This is useful for evaluating and visualizing the tree.
 
 ```shell
 $ echo -n '2025-01-27' | fandango parse -f iso8601.fan -o - --format=tree
